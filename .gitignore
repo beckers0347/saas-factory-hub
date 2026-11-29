@@ -3,3 +3,5 @@
 node_modules/
 state/
 *.approved.json
+# Local product checkouts; each is its own repo.
+products/
